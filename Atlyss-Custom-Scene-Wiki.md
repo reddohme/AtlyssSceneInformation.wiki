@@ -7,4 +7,4 @@ map_*SCENENAME*.unity
 > * [_MapInstance](https://github.com/reddohme/AtlyssSceneInformation/wiki/_MapInstance---Zone-Types)
 > * Spawnpoint
 > * _Environment
-> > * Map Visual Override Trigger
+> > * Map Visual Override Trigger (Optional)
