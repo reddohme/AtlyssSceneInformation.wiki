@@ -4,6 +4,6 @@ Map Data must be written prior to attempting to load the scene.
 Scene Hierarchy Example:
 
 map_*SCENENAME*.unity
-> * _MapInstance
+> * [_MapInstance](https://github.com/reddohme/AtlyssSceneInformation/wiki/_MapInstance---Zone-Types)
 > * Spawnpoint
 > * _Environment
