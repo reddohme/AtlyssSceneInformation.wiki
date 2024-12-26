@@ -50,7 +50,8 @@ For ease of understanding any specific variables or examples are taken from the 
 > * Weather Particle System (Object defined by User)
 > * Chance for Weather (Range 1-100, Chance per every in game hour, assuming that its outside of the buffer time.)
 > * Weather Interval Buffer (Default 195, In Seconds, amount of time in between weather changes.)
-* Use Override Visuals (Boolean)
+* Use Override Visuals (Boolean, Variable in runtime)
+> * Enabled when within a **Map Visual Override Trigger** volume
 * Day Time Particles (List)
 * Night Time Particles (List)
 
