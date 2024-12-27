@@ -12,5 +12,5 @@ map_*SCENENAME*.unity
 > * [Creep Spawner / Creep Arena](https://github.com/reddohme/AtlyssSceneInformation/wiki/Creep-Spawner-amd-Creep-Arena) (Enemies / Training Dummies)
 > * [_entity_portal](https://github.com/reddohme/AtlyssSceneInformation/wiki/_entity_portal)
 > * [entity_gatedoor](https://github.com/reddohme/AtlyssSceneInformation/wiki/_entity_gatedoor)
-> * _interactTrig
+> * [_interactTrig](https://github.com/reddohme/AtlyssSceneInformation/wiki/_interactTrig)
 > * Map Visual Override Trigger (Optional)
