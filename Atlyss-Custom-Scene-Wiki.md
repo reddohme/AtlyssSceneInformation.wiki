@@ -9,6 +9,7 @@ map_*SCENENAME*.unity
 > * [Spawnpoint](https://github.com/reddohme/AtlyssSceneInformation/wiki/Spawnpoint)
 > * [_Environment](https://github.com/reddohme/AtlyssSceneInformation/wiki/_Environment)
 > * _NAVMESH (Needed for Wandering Creeps)
-> * Creep Spawner / Creep Arena (Enemies / Training Dummies)
+> * [Creep Spawner / Creep Arena](https://github.com/reddohme/AtlyssSceneInformation/wiki/Creep-Spawner-amd-Creep-Arena) (Enemies / Training Dummies)
 > * [_entity_portal](https://github.com/reddohme/AtlyssSceneInformation/wiki/_entity_portal)
+> * entity_gatedoor
 > * Map Visual Override Trigger (Optional)
