@@ -6,6 +6,6 @@ Scene Hierarchy Example:
 
 map_*SCENENAME*.unity
 > * [_MapInstance](https://github.com/reddohme/AtlyssSceneInformation/wiki/_MapInstance---Zone-Types)
-> * Spawnpoint
+> * [Spawnpoint](https://github.com/reddohme/AtlyssSceneInformation/wiki/Spawnpoint)
 > * _Environment
 > > * Map Visual Override Trigger (Optional)
