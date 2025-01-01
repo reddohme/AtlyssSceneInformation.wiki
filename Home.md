@@ -14,3 +14,6 @@ map_*SCENENAME*.unity
 > * [entity_gatedoor](https://github.com/reddohme/AtlyssSceneInformation/wiki/_entity_gatedoor)
 > * [_interactTrig](https://github.com/reddohme/AtlyssSceneInformation/wiki/_interactTrig)
 > * Map Visual Override Trigger (Optional)
+
+See Also:
+[Pattern Instance Manager](https://github.com/reddohme/AtlyssSceneInformation/wiki/Pattern-Instance-Manager) (Used by Dungeon zones)
