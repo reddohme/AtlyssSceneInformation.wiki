@@ -16,4 +16,6 @@ map_*SCENENAME*.unity
 > * Map Visual Override Trigger (Optional)
 
 See Also:
+
+
 [Pattern Instance Manager](https://github.com/reddohme/AtlyssSceneInformation/wiki/Pattern-Instance-Manager) (Used by Dungeon zones)
